@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Micro‑SaaS API Testing Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <nav class="sidebar">
+      <h2>Micro‑SaaS</h2>
+      <ul>
+        <li><a href="#" id="nav-dashboard" class="active">Dashboard</a></li>
+        <li><a href="#" id="nav-tests">Test Runner</a></li>
+      </ul>
+    </nav>
+    <main class="main-content" id="content">
+      <!-- Dashboard view -->
+      <section id="view-dashboard">
+        <h1>Welcome to API Testing Tool</h1>
+        <p>Use the sidebar to navigate.</p>
+        <div class="stats">
+          <div>Total Tests: <span id="total-tests">0</span></div>
+          <div>Last Run: <span id="last-run">-</span></div>
+        </div>
+      </section>
+      <!-- Test Runner view -->
+      <section id="view-tests" class="hidden">
+        <h1>Test Suite Runner</h1>
+        <div id="runner-container">
+          <p>Loading Test Runner...</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
